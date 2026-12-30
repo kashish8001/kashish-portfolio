@@ -12,7 +12,14 @@ const timelineItems = [
     summary:
       "Conducted research on healthcare datasets for predictive analytics and classification using Python. Worked on data preprocessing, exploratory data analysis, feature engineering, model evaluation, supervised and ensemble learning, neural networks, hyperparameter tuning, and cross-validation. Contributed to an ongoing research project intended for an AAAI 2027 conference paper and an Elsevier book chapter.",
     tags: ["Python", "Machine Learning", "Healthcare Analytics"]
-  }
+  },
+  {
+  title: "Frontend Developer Intern | SWYNEX Technologies",
+  period: "December 2026 – Present",
+  summary:
+    "Developing a responsive retail storefront using React, JavaScript, HTML and CSS as part of a project-based internship. Built a product catalog with CSV data processing and validation for 24 fictional product records, responsive product cards, and automated tests using Vitest. Currently working on cart interactions, product API integration, testing, and deployment.",
+  tags: ["React", "JavaScript", "HTML", "CSS", "Vite", "Vitest", "Frontend Development"]
+}
 ];
 
 export function ExperienceSection() {

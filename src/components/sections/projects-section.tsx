@@ -72,7 +72,19 @@ const projects: Project[] = [
     previewType: "image",
     previewImage: "/projects/3D-multi-window.jpeg",
     liveUrl: "https://3d-multi-window.netlify.app/"
-  }
+  },
+  {
+  title: "Responsive Retail Storefront",
+  description:
+    "A responsive retail product catalog featuring CSV-based product data processing, validation, and interactive product listings across desktop, tablet, and mobile screens.",
+  tech: ["React", "JavaScript", "Vite", "CSS", "Vitest", "CSV"],
+  previewLabel: "Responsive product catalog",
+  previewType: "image",
+  previewImage: "/projects/retail-storefront.png",
+  githubUrl: "https://github.com/kashish8001/SWYNEX-Build-Responsive-Catalog",
+  liveUrl: "https://retailstorefront.netlify.app/"
+}
+
 ];
 
 function ProjectCard({ project, index }: { project: Project; index: number }) {
